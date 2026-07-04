@@ -1,0 +1,209 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="c4-contenedores-banca-bp" name="C4 - Nivel 2">
+    <mxGraphModel dx="1071" dy="699" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=16;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;fontStyle=1;" value="C4 - Nivel 2: Diagrama de Contenedores" vertex="1">
+          <mxGeometry height="30" width="520" x="700" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_cliente" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Cliente&lt;br&gt;[Persona]" vertex="1">
+          <mxGeometry height="60" width="40" x="100" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_operador" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Operador BP&lt;br&gt;[Persona]" vertex="1">
+          <mxGeometry height="55" width="30" x="110" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="b_canales" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#9fb6c9;dashed=1;dashPattern=8 8;fontSize=15;fontStyle=1;verticalAlign=top;align=center;spacingTop=10;strokeWidth=2;fontFamily=Helvetica;" value="Canales digitales" vertex="1">
+          <mxGeometry height="330" width="260" x="175" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="app_movil" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="App Móvil&lt;br&gt;[Flutter]&lt;br&gt;Android/iOS, biometría local" vertex="1">
+          <mxGeometry height="70" width="170" x="220" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="spa_web" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="SPA Banca Web&lt;br&gt;[Angular + TypeScript]&lt;br&gt;Front web responsive" vertex="1">
+          <mxGeometry height="70" width="170" x="220" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="consola_op" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Consola Operativa&lt;br&gt;[Angular]&lt;br&gt;Soporte y seguimiento" vertex="1">
+          <mxGeometry height="70" width="170" x="220" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="b_borde" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#9fb6c9;dashed=1;dashPattern=8 8;fontSize=15;fontStyle=1;verticalAlign=top;align=center;spacingTop=10;strokeWidth=2;fontFamily=Helvetica;" value="Borde seguro y gestión de APIs" vertex="1">
+          <mxGeometry height="380" width="645" x="465" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="waf_cdn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="WAF + CDN&lt;br&gt;[Protección L7, TLS, cache estático]" vertex="1">
+          <mxGeometry height="65" width="185" x="495" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="api_gateway" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d8f5;strokeColor=#6c8ebf;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="API Gateway&lt;br&gt;[API Management]&lt;br&gt;Rate limit, OAuth2/JWT, versionado" vertex="1">
+          <mxGeometry height="65" width="190" x="725" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="idp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="IdP OAuth2/OIDC&lt;br&gt;[Keycloak/Auth0]&lt;br&gt;Autenticación, PKCE, MFA" vertex="1">
+          <mxGeometry height="65" width="180" x="830" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="bff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d8f5;strokeColor=#6c8ebf;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="BFF Web/Móvil&lt;br&gt;[Spring Boot]&lt;br&gt;Agrega experiencia para canales" vertex="1">
+          <mxGeometry height="65" width="185" x="880" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="b_servicios" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#9fb6c9;dashed=1;dashPattern=8 8;fontSize=15;fontStyle=1;verticalAlign=top;align=center;spacingTop=10;strokeWidth=2;fontFamily=Helvetica;" value="Servicios de negocio" vertex="1">
+          <mxGeometry height="925" width="295" x="1140" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_frecuentes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Cuentas Frecuentes&lt;br&gt;[Quarkus]&lt;br&gt;Personalización y favoritos" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_clientes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Clientes&lt;br&gt;[Quarkus]&lt;br&gt;Datos básicos y estado" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_transacciones" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Transacciones&lt;br&gt;[Quarkus]&lt;br&gt;Validación, orquestación y pagos" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_pagos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Pagos&lt;br&gt;[Quarkus]&lt;br&gt;Pagos propios e interbancarios" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_movimientos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Movimientos&lt;br&gt;[Quarkus]&lt;br&gt;Histórico y consultas" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="427" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_auditoria" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Auditoría&lt;br&gt;[Quarkus]&lt;br&gt;Eventos inmutables" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_notificaciones" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Notificaciones&lt;br&gt;[Quarkus]&lt;br&gt;Plantillas y preferencias" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="593" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_onboarding" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8c4e8;strokeColor=#9673a6;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Onboarding&lt;br&gt;[Quarkus]&lt;br&gt;KYC, liveliness y alta cliente" vertex="1">
+          <mxGeometry height="58" width="205" x="1185" y="676" as="geometry" />
+        </mxCell>
+        <mxCell id="b_datos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#9fb6c9;dashed=1;dashPattern=8 8;fontSize=15;fontStyle=1;verticalAlign=top;align=center;spacingTop=10;strokeWidth=2;fontFamily=Helvetica;" value="Datos y eventos" vertex="1">
+          <mxGeometry height="670" width="310" x="1540" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="cache" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;align=center;verticalAlign=middle;spacing=8;perimeter=ellipsePerimeter;aspect=fixed;" value="Cache[Redis/LastCache]Cache estático y sesiones" vertex="1">
+          <mxGeometry height="70" width="205" x="1575" y="188.5" as="geometry" />
+        </mxCell>
+        <mxCell id="db_trans" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=8;perimeter=ellipsePerimeter;aspect=fixed;" value="BD Transaccional&lt;br&gt;[Aurora PostgreSQL / Oracle]&lt;br&gt;ACID, maestros" vertex="1">
+          <mxGeometry height="70" width="205" x="1590" y="278.5" as="geometry" />
+        </mxCell>
+        <mxCell id="data_lake" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=8;perimeter=ellipsePerimeter;aspect=fixed;" value="Data Lake / DWH&lt;br&gt;[S3 + Glue + Redshift]&lt;br&gt;Analítica, reportes y fraude" vertex="1">
+          <mxGeometry height="70" width="205" x="1590" y="528.5" as="geometry" />
+        </mxCell>
+        <mxCell id="repo_auditoria" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=8;perimeter=ellipsePerimeter;aspect=fixed;" value="Repositorio Auditoría&lt;br&gt;[OpenSearch + S3]&lt;br&gt;Trazabilidad, búsqueda y retención" vertex="1">
+          <mxGeometry height="70" width="205" x="1610" y="688.5" as="geometry" />
+        </mxCell>
+        <mxCell id="b_integracion" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#9fb6c9;dashed=1;dashPattern=8 8;fontSize=15;fontStyle=1;verticalAlign=top;align=center;spacingTop=10;strokeWidth=2;fontFamily=Helvetica;" value="Integración con sistemas internos/externos" vertex="1">
+          <mxGeometry height="430" width="270" x="1900" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="capa_integracion" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Capa de Integración&lt;br&gt;[Adapters + ESB]&lt;br&gt;REST/SOAP, transformación y circuit breaker" vertex="1">
+          <mxGeometry height="62" width="230" x="1910" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="prov_notif" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c9e7e7;strokeColor=#5a9a9a;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Proveedor Notificaciones&lt;br&gt;[Sistema externo]" vertex="1">
+          <mxGeometry height="50" width="190" x="1920" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_biometrico" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Biométrico&lt;br&gt;[RegistroCivil/Face API]" vertex="1">
+          <mxGeometry height="50" width="190" x="1200" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="red_pagos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Red de Pagos&lt;br&gt;[Sistema externo]" vertex="1">
+          <mxGeometry height="45" width="150" x="1930" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="detalle_cliente" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Sistema Detalle Cliente&lt;br&gt;[Sistema externo]" vertex="1">
+          <mxGeometry height="45" width="150" x="1930" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="core_bancario" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Core Bancario BP&lt;br&gt;[Sistema interno/legacy]" vertex="1">
+          <mxGeometry height="50" width="190" x="1185" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cliente_app" edge="1" parent="1" source="actor_cliente" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="app_movil" value="uso">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cliente_web" edge="1" parent="1" source="actor_cliente" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="spa_web" value="navegación">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="305" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_operador_console" edge="1" parent="1" source="actor_operador" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="consola_op" value="monitoreo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_app_waf" edge="1" parent="1" source="app_movil" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="waf_cdn" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_web_waf" edge="1" parent="1" source="spa_web" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="waf_cdn" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_console_waf" edge="1" parent="1" source="consola_op" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="waf_cdn" value="HTTPS/VPN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_waf_gateway" edge="1" parent="1" source="waf_cdn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="api_gateway" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gateway_idp" edge="1" parent="1" source="api_gateway" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="idp" value="OIDC / JWT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gateway_bff" edge="1" parent="1" source="api_gateway" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="bff" value="REST/JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bff_svc_frecuentes" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_frecuentes" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="398" />
+              <mxPoint x="1120" y="124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bff_svc_clientes" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_clientes" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="398" />
+              <mxPoint x="1130" y="207" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bff_svc_transacciones" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_transacciones" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="398" />
+              <mxPoint x="1160" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bff_svc_pagos" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_pagos" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bff_svc_movimientos" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_movimientos" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bff_svc_auditoria" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_auditoria" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="398" />
+              <mxPoint x="1160" y="539" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bff_svc_notificaciones" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_notificaciones" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="398" />
+              <mxPoint x="1150" y="622" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bff_svc_onboarding" edge="1" parent="1" source="bff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;strokeColor=#607d8b;endArrow=block;" target="svc_onboarding" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="398" />
+              <mxPoint x="1110" y="705" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_onboarding_bio" edge="1" parent="1" source="svc_onboarding" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3f5364;fontSize=10;fontFamily=Helvetica;" target="svc_biometrico" value="biometría/KYC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bus_eventos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Bus de Eventos&lt;br&gt;[Kafka/MSK]&lt;br&gt;Eventos, outbox, notificaciones" vertex="1">
+          <mxGeometry height="62" width="205" x="1590" y="422.5" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_regulatorio" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" value="Servicio Regulatorio&lt;br&gt;[Sistema externo]" vertex="1">
+          <mxGeometry height="45" width="150" x="1930" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="-Fi8B-9fA0WBqdkKZeO1-3" edge="1" parent="1" source="b_servicios" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.652;entryDx=0;entryDy=0;entryPerimeter=0;" target="b_datos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-Fi8B-9fA0WBqdkKZeO1-4" edge="1" parent="1" source="b_datos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.005;entryY=0.401;entryDx=0;entryDy=0;entryPerimeter=0;" target="b_integracion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

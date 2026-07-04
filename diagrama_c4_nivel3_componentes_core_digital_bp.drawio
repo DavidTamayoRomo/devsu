@@ -1,0 +1,213 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="c4-nivel3-core-digital-bp" name="C4 Nivel 3 - Componentes">
+    <mxGraphModel dx="803" dy="524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=13;fontStyle=1;" value="C4 - Nivel 3: Diagrama de Componentes del Core Digital BP" vertex="1">
+          <mxGeometry height="25" width="520" x="390" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="core_boundary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#a6bddb;dashed=1;dashPattern=8 4;fontFamily=Arial;fontSize=12;align=center;verticalAlign=top;spacingTop=6;" value="Core Digital BP - Componentes internos" vertex="1">
+          <mxGeometry height="380" width="640" x="500" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="api_gateway" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="API Gateway&#xa;Valida JWT, cuotas, rutas" vertex="1">
+          <mxGeometry height="38" width="120" x="20" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="bff_canal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="BFF Canal&#xa;Compone respuestas y evita acoplar UI a dominios" vertex="1">
+          <mxGeometry height="38" width="210" x="210" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka_msk" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#d5e8d4;strokeColor=#82b366;" value="Kafka/MSK&#xa;Eventos de dominio" vertex="1">
+          <mxGeometry height="40" width="95" x="270" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="middleware_seguridad" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#f8cecc;strokeColor=#b85450;" value="Middleware de Seguridad&#xa;Scopes, RBAC, ABAC, consentimiento" vertex="1">
+          <mxGeometry height="38" width="170" x="510" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="gestor_auditoria" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Gestor de Auditoría&#xa;Append only, correlación, no repudio" vertex="1">
+          <mxGeometry height="42" width="170" x="510" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="publicador_notificaciones" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#d5f5f6;strokeColor=#5c9ea0;" value="Publicador de Notificaciones&#xa;Evento + plantilla + preferencia" vertex="1">
+          <mxGeometry height="40" width="170" x="510" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="V0SEn3p3G5NC9uKHm3cR-2" edge="1" parent="1" source="comp_consulta_cliente" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="redis_cache" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="comp_consulta_cliente" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Componente Consulta Cliente&#xa;Datos básicos y detalle" vertex="1">
+          <mxGeometry height="40" width="150" x="715" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="comp_pagos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Componente Pagos&#xa;Pagos propios e interbancarios" vertex="1">
+          <mxGeometry height="40" width="150" x="715" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="orq_transferencias" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Orquestador Transferencias&#xa;Saga, idempotencia, límites" vertex="1">
+          <mxGeometry height="42" width="150" x="715" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="comp_movimientos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Componente Movimientos&#xa;Histórico, filtros y paginación" vertex="1">
+          <mxGeometry height="40" width="150" x="715" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="auditoria_db" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#fff2cc;strokeColor=#d6b656;perimeter=ellipsePerimeter;aspect=fixed;" value="Auditoría&#xa;OpenSearch/S3" vertex="1">
+          <mxGeometry height="44" width="90" x="550" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="servicios_notificacion" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#d5f5f6;strokeColor=#5c9ea0;" value="Servicios de Notificación" vertex="1">
+          <mxGeometry height="36" width="135" x="860" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="redis_cache" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#fff2cc;strokeColor=#d6b656;perimeter=ellipsePerimeter;aspect=fixed;" value="Redis Cache&#xa;Datos frecuentes, tokens no sensibles" vertex="1">
+          <mxGeometry height="50" width="160" x="530" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bd_transaccional" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#fff2cc;strokeColor=#d6b656;perimeter=ellipsePerimeter;aspect=fixed;" value="BD Transaccional&#xa;Cuentas, saldos, favoritos" vertex="1">
+          <mxGeometry height="50" width="150" x="970" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="adaptador_detalle_cliente" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#d5e8d4;strokeColor=#82b366;" value="Adaptador Detalle Cliente&#xa;Consulta enriquecida bajo demanda" vertex="1">
+          <mxGeometry height="40" width="150" x="960" y="236" as="geometry" />
+        </mxCell>
+        <mxCell id="adaptador_core_bancario" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#d5e8d4;strokeColor=#82b366;" value="Adaptador Core Bancario&#xa;Anticorruption layer, REST/SOAP" vertex="1">
+          <mxGeometry height="42" width="150" x="960" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="adaptador_riesgo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#f8d7da;strokeColor=#b85450;" value="Adaptador Riesgo/Fraude&#xa;Scoring y reglas" vertex="1">
+          <mxGeometry height="40" width="150" x="970" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogo_transaccional" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#d5e8d4;strokeColor=#82b366;" value="Catálogo Transaccional&#xa;Consistencia DB + eventos" vertex="1">
+          <mxGeometry height="42" width="150" x="970" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="sistema_detalle_cliente" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#eadcf8;strokeColor=#9673a6;" value="Sistema Detalle Cliente" vertex="1">
+          <mxGeometry height="36" width="135" x="1170" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="core_bancario_legacy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#eadcf8;strokeColor=#9673a6;" value="Core Bancario Legacy" vertex="1">
+          <mxGeometry height="36" width="135" x="1170" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="motor_fraude_riesgo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;spacing=6;fontFamily=Arial;fontSize=10;fillColor=#f8d7da;strokeColor=#b85450;" value="Motor Fraude/Riesgo" vertex="1">
+          <mxGeometry height="36" width="135" x="1170" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="api_gateway" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="bff_canal" value="REST/JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="bff_canal" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="middleware_seguridad" value="valida y permisos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="kafka_msk" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="gestor_auditoria" value="eventos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="365" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="kafka_msk" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="publicador_notificaciones" value="eventos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="kafka_msk" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="catalogo_transaccional" value="evento">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="565" />
+              <mxPoint x="885" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="middleware_seguridad" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="comp_consulta_cliente" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="middleware_seguridad" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="comp_pagos" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="middleware_seguridad" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="orq_transferencias" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="gestor_auditoria" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="orq_transferencias" value="eventos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="gestor_auditoria" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="auditoria_db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="publicador_notificaciones" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="servicios_notificacion" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="publicador_notificaciones" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="orq_transferencias" value="evento">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="publicador_notificaciones" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="comp_movimientos" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="comp_consulta_cliente" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="bd_transaccional" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="comp_consulta_cliente" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="adaptador_detalle_cliente" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="comp_consulta_cliente" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="adaptador_core_bancario" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="comp_pagos" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="bd_transaccional" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="comp_pagos" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="adaptador_core_bancario" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="comp_pagos" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="adaptador_riesgo" value="pre-validación">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="comp_pagos" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="catalogo_transaccional" value="evento confirmado">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="orq_transferencias" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="adaptador_core_bancario" value="débito/crédito">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="orq_transferencias" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="adaptador_riesgo" value="pre-validación">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="orq_transferencias" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="catalogo_transaccional" value="evento confirmado">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="orq_transferencias" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="bd_transaccional" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="comp_movimientos" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="bd_transaccional" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e28" edge="1" parent="1" source="comp_movimientos" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="catalogo_transaccional" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="adaptador_detalle_cliente" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="sistema_detalle_cliente" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" edge="1" parent="1" source="adaptador_core_bancario" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="core_bancario_legacy" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" edge="1" parent="1" source="adaptador_riesgo" style="endArrow=block;html=1;rounded=0;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="motor_fraude_riesgo" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="catalogo_transaccional" style="endArrow=block;html=1;rounded=1;curved=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="kafka_msk" value="publica eventos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="570" />
+              <mxPoint x="430" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="servicios_notificacion" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#2d4059;fontFamily=Arial;fontSize=8;" target="publicador_notificaciones" value="historial">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
